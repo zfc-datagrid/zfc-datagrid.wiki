@@ -1,1 +1,1 @@
-If you are looking for ZfcDatagrid documentation, please go [to this page](https://github.com/zfc-datagrid/ZfcDatagrid/tree/master/docs).
+If you are looking for ZfcDatagrid documentation, please go [to this page](https://github.com/zfc-datagrid/zfc-datagrid/tree/master/docs).
